@@ -1,4 +1,6 @@
-# **_Moscow Cat Museum_** is a museum in Moscow, created in 1993 and dedicated entirely to the theme of _cats_ in _art_ and life.
+# **Nikitina E.A.**
+
+## **_Moscow Cat Museum_** is a museum in Moscow, created in 1993 and dedicated entirely to the theme of _cats_ in _art_ and life.
 
 ## **History**
 Between May and June 1992, exhibitions organised by Andrei Abramov were held around Moscow, with painters, sculptors, and other artists, with a focus on the feline form.[1] The exhibition program was titled 'Cat's Eye', and this would be a running title for special exhibits at the museum.[2] The program was so successful that it led Andrei creating the Moscow Cat Museum in Moscow, Central Federal District in March 1993. As well as art ranging from batiks to photographs, the museum also includes books, toys, and suits, all centered on the theme of cats.[3][4] The museum later had to be moved to Rublyovskoye Shosse as the initial sponsors, a pet food company, withdrew their funding.[1]
